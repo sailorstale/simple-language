@@ -1,7 +1,7 @@
 {
   "name": "simple-language",
   "displayName": "Simple Language",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Claude writes plainly in Russian and English: everyday words, full sentences, no jargon; the language is detected from your message. / Claude пишет просто по-русски и по-английски: понятными словами, законченными предложениями, без канцелярита; язык определяется по твоему сообщению.",
   "author": {
     "name": "sailorstale",
